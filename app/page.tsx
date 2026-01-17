@@ -1,11 +1,11 @@
 "use client";
 
-import Name from "./components/Name";
+import NameAndPhoto from "./components/NameAndPhoto";
 
 export default function Home() {
   return (
-    <div>
-      <Name />
+    <div className="flex justify-center items-center container mx-auto">
+      <NameAndPhoto />
     </div>
   );
 }
