@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import Handles from "./Handles";
+import profilePic from "@/public/Ocean_view.jpg";
 
 export default function NameAndPhoto() {
     return (
@@ -15,7 +16,7 @@ export default function NameAndPhoto() {
                             Rishi Sundaram
                         </h1>
                         <p className="text-lg md:text-xl font-medium text-emerald-200/80">
-                            Software Engineer @ Grange Insurance
+                            Software Engineer II @ Grange Insurance
                         </p>
                     </div>
 
@@ -34,7 +35,7 @@ export default function NameAndPhoto() {
                 <div className="flex justify-center items-center w-full relative group">
                     <div className="relative w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-emerald-500/30 shadow-[0_0_40px_rgba(16,185,129,0.15)] group-hover:shadow-[0_0_60px_rgba(16,185,129,0.3)] transition-all duration-500">
                         <Image
-                            src=""
+                            src={profilePic}
                             alt="Rishi Sundaram"
                             fill
                             className="object-cover scale-110 group-hover:scale-100 transition-transform duration-700 ease-in-out"
