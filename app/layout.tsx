@@ -2,6 +2,7 @@ import { Metadata } from "next";
 import { Montserrat } from "next/font/google";
 import "./globals.css";
 import MeshBackground from "./components/MeshBackground";
+import { SpeedInsights } from "@vercel/speed-insights/next"
 
 const montserrat = Montserrat({ subsets: ["latin"] });
 const metadata: Metadata = {
@@ -21,6 +22,7 @@ export default function RootLayout({
         className={`antialiased bg-black text-white ${montserrat.className} `}
       >
         <MeshBackground />
+        <SpeedInsights />
         {children}
       </body>
     </html>
