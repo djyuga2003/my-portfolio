@@ -36,7 +36,7 @@ export default function MeshBackground() {
             const offsetY = time % space;
 
             ctx.lineWidth = 0.5;
-            ctx.strokeStyle = "rgba(91, 91, 91, 0.69)"; // Very thin gray lines
+            ctx.strokeStyle = "rgba(83, 91, 88, 0.69)"; // Very thin gray lines
 
             // Draw vertical lines
             for (let x = -space + (offsetX % space); x < canvas.width + space; x += space) {

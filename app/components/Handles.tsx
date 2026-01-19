@@ -6,7 +6,7 @@ const socialLinks = [
     { name: "Github", icon: FaGithub, url: "https://github.com/djyuga2003" },
     { name: "LinkedIn", icon: FaLinkedin, url: "https://www.linkedin.com/in/rishi-sundaram-vr/" }, // Placeholder URL, best guess or generic
     { name: "X", icon: FaXTwitter, url: "https://x.com/rishi_sundaram" },
-    { name: "Instagram", icon: FaInstagram, url: "https://instagram.com" },
+    // { name: "Instagram", icon: FaInstagram, url: "https://instagram.com" },
 ];
 
 export default function Handles() {
